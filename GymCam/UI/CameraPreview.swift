@@ -5,7 +5,7 @@ import UIKit
 
 /// Layer coordinates and sensor coordinates differ after rotation, mirroring and cropping.
 struct CameraPreview: UIViewRepresentable {
-    let session: AVCaptureSession
+    let session: AVCaptureSession?
     let device: AVCaptureDevice?
     let remoteEnabled: Bool
     let onShutter: () -> Void

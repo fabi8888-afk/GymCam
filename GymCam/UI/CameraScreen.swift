@@ -143,7 +143,7 @@ struct CameraScreen: View {
             ZStack {
                 Color.black
                 ZStack {
-                    CameraPreview(session: camera.session, device: camera.activeDevice,
+                    CameraPreview(session: camera.previewSession, device: camera.activeDevice,
                                   remoteEnabled: camera.isReady && panel == nil && !model.run.isActive,
                                   onShutter: { model.shutter() },
                                   onFocus: { location, devicePoint in
@@ -173,7 +173,6 @@ struct CameraScreen: View {
                 if !camera.isReady { availabilityView }
             }
         }
-        .accessibilityIdentifier("viewfinder")
     }
 
     private func adjustExposure(_ distance: CGFloat, _ finished: Bool) {

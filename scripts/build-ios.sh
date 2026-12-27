@@ -34,8 +34,11 @@ xcodebuild "${common[@]}" -resolvePackageDependencies
 xcrun simctl list devices available
 simulator_id="$(python3 scripts/select_simulator.py)"
 echo "Verwende iPhone-Simulator $simulator_id"
+xcrun simctl bootstatus "$simulator_id" -b >build/reports/simulator-boot.log 2>&1 &
+boot_pid=$!
 simulator=(-destination "platform=iOS Simulator,id=$simulator_id" -derivedDataPath build/Simulator -configuration Debug)
 xcodebuild "${common[@]}" "${simulator[@]}" build-for-testing
+wait "$boot_pid"
 xcodebuild "${common[@]}" "${simulator[@]}" -parallel-testing-enabled NO \
     -resultBundlePath "$result_dir" test-without-building
 xcrun xcresulttool get test-results summary --path "$result_dir" > build/reports/tests.json

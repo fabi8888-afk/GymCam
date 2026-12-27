@@ -20,6 +20,7 @@ final class CameraModel: ObservableObject {
     @Published private(set) var thumbnail: UIImage?
     @Published var message = ""
     var session: AVCaptureSession { hardware.session }
+    var previewSession: AVCaptureSession? { mock ? nil : hardware.session }
 
     init(mock: Bool, denied: Bool, saver: any PhotoSaving = PhotoPipeline()) {
         self.mock = mock

@@ -108,8 +108,14 @@ private struct NumberChoice: View {
     let limits: ClosedRange<Int>
     var body: some View {
         Section(title) {
-            Menu("Vorgaben · \(value) \(unit)") {
-                ForEach(steps, id: \.self) { n in Button("\(n) \(unit)") { value = n } }
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 63))]) {
+                ForEach(steps, id: \.self) { n in
+                    Button("\(n) \(unit)") { value = n }
+                        .buttonStyle(.bordered)
+                        .tint(n == value ? CameraTheme.accent : .secondary)
+                        .accessibilityAddTraits(n == value ? .isSelected : [])
+                        .accessibilityIdentifier("choice-\(title)-\(n)")
+                }
             }
             HStack {
                 Text("Eigener Wert")
