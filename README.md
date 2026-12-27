@@ -2,7 +2,7 @@
 
 Native iPhone-Kamera für Posingserien und vergleichbare Fortschrittsfotos. GymCam bevorzugt im Modus **Natural** Bayer-RAW und entwickelt daraus ein SDR-Foto. Die Zeile unter dem Modus zeigt den tatsächlich vorgesehenen Aufnahmeweg für das gewählte Objektiv. Beim ersten Start ist die Hauptkamera mit −0,3 EV eingestellt.
 
-**Zum Einrichten unter Windows:** [Build, Installation und wöchentliche Erneuerung](INSTALLATION_WINDOWS.md). Die iPhone-Abnahme steht aus. [Prüfstand](STATUS.md)
+**Unter Windows installieren:** Die geprüfte Geräte-IPA aus dem [erfolgreichen Build](https://github.com/fabi8888-afk/GymCam/actions/runs/52107114560) mit Sideloadly signieren. Im lokalen Projekt liegt sie unter `build/GymCam.ipa`. Version 1.0.0 hat alle elf Simulator-Tests bestanden. Die Kamera-Abnahme am physischen iPhone steht aus. [Installation und wöchentliche Erneuerung](INSTALLATION_WINDOWS.md) · [Prüfstand](STATUS.md)
 
 ## Kurzbedienung
 

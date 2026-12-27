@@ -16,8 +16,10 @@
 | Swift-Syntax unter Windows | Alle 13 App- und Testquelldateien mit Tree-sitter Swift geparst. Keine Syntaxbefunde. Dies umfasst keine SDK-Typprüfung. |
 | Build-Hilfen auf Windows | Simulatorwahl mit zwei Laufzeiten und Ablehnung einer fehlenden passenden Laufzeit geprüft. IPA-Prüfer mit defekter Verzeichnisstruktur und Simulator-Metadaten ausgeführt. Beide ungültigen Pakete wurden abgewiesen. |
 | Projektressourcen | Projekt-Scheme, Berechtigungsdateien und 1024-Pixel-RGB-Icon im früheren Zwischenstand geprüft. Beide neuen Signal-Assets als lesbare Mono-WAV-Dateien mit 22.050 Hz geprüft. |
-| macOS-Build und XCTest | Ergebnis des autorisierten GitHub-Actions-Laufs steht aus. |
-| Installierbare App | Noch keine geprüfte Geräte-IPA. Anschließend Signierung auf dem Windows-PC und Installation auf dem iPhone erforderlich. |
+| Erster Simulatorlauf | App, Unit- und UI-Testtargets mit Xcode 26.6 kompiliert. 7 von 7 Unit-Tests erfolgreich, 2 von 4 UI-Tests erfolgreich. Die fehlgeschlagenen UI-Prüfungen betrafen den Bezeichner des Kamerarechtehinweises und die Auswahl der Timer-Vorgabe. Beide Stellen wurden korrigiert. [Erstes Xcode-Protokoll](https://github.com/fabi8888-afk/GymCam/actions/runs/52104893748) |
+| Erneute Prüfung | Erfolgreich für Commit `1c6c654` mit Xcode 26.6. iPhone-17-Simulator mit iOS 26.5. **7 Unit-Tests und 4 UI-Tests bestanden**, keine Fehler und keine übersprungenen Tests. [Vollständiger GitHub-Lauf](https://github.com/fabi8888-afk/GymCam/actions/runs/52107114560) |
+| iPhone-Build | Release 1.0.0 (1), Mindestversion iOS 17.0, Bundle-ID `de.gymcam.camera`. Separater iphoneos-Build erfolgreich. Die Pipeline prüfte ARM64 und Mach-O-Plattform IOS im IPA-Archiv und stellte es als Artefakt bereit. |
+| Windows-Auslieferung | Lokaler Download unter `build/GymCam.ipa`, 2.238.212 Bytes, SHA-256 `886edcb38f1e2d0455b036c518b8dfcc713cd249443d8585aeb20ab160259db3`. ZIP-Integrität, Payload-Struktur, Bundle-ID, ARM64 und iPhone-Plattform auf Windows erneut geprüft. Das Paket muss für das eigene Gerät signiert werden. Echte Protokolle und Testbündel liegen lokal unter `build/reports/`. |
 | Physisches iPhone | Offen. Vorrang haben Bayer-/ProRAW-Erkennung je Objektiv, Natural-Bildqualität, EV, Orientierung, RAW-Paare und längere Serien mit tatsächlich verfügbarem Intervall. |
 
 Die fotografische Qualität und das Verhalten von Drittanbieter-Fernauslösern lassen sich erst bei der Geräteabnahme beurteilen. Die MIT-Lizenz wurde als Projektlizenz gewählt.
