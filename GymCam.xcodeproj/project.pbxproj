@@ -1,0 +1,510 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		000000000000000000000004 /* Project */ = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastSwiftUpdateCheck = "2660";
+				LastUpgradeCheck = "2660";
+				TargetAttributes = {
+					000000000000000000000001 = {
+						CreatedOnToolsVersion = "26.6";
+					};
+					000000000000000000000002 = {
+						CreatedOnToolsVersion = "26.6";
+						TestTargetID = "000000000000000000000001";
+					};
+					000000000000000000000003 = {
+						CreatedOnToolsVersion = "26.6";
+						TestTargetID = "000000000000000000000001";
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000005 /* Project configurations */;
+			developmentRegion = "de";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"de",
+				"Base",
+			);
+			mainGroup = 000000000000000000000006 /* Root */;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 000000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000001 /* GymCam */,
+				000000000000000000000002 /* GymCamTests */,
+				000000000000000000000003 /* GymCamUITests */,
+			);
+		};
+		000000000000000000000006 /* Root */ = {
+			isa = "PBXGroup";
+			children = (
+				000000000000000000000008 /* App */,
+				000000000000000000000009 /* Core */,
+				00000000000000000000000A /* Hardware */,
+				00000000000000000000000B /* UI */,
+				00000000000000000000000C /* Tests */,
+				00000000000000000000000D /* UITests */,
+				00000000000000000000000E /* Resources */,
+				00000000000000000000000F /* GymCam-Info.plist */,
+				000000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 /* App */ = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			name = "App";
+			path = "GymCam/App";
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 /* Core */ = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			name = "Core";
+			path = "GymCam/Core";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* Hardware */ = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			name = "Hardware";
+			path = "GymCam/Hardware";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* UI */ = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			name = "UI";
+			path = "GymCam/UI";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C /* Tests */ = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			name = "Tests";
+			path = "Tests";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000D /* UITests */ = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			name = "UITests";
+			path = "UITests";
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* Products */ = {
+			isa = "PBXGroup";
+			children = (
+				000000000000000000000010 /* GymCam.app */,
+				000000000000000000000011 /* GymCamTests.xctest */,
+				000000000000000000000012 /* GymCamUITests.xctest */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000E /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				000000000000000000000013 /* Assets.xcassets */,
+				000000000000000000000014 /* PrivacyInfo.xcprivacy */,
+			);
+			name = "Resources";
+			path = "GymCam/Resources";
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F /* GymCam-Info.plist */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			name = "GymCam-Info.plist";
+			path = "Config/GymCam-Info.plist";
+			sourceTree = "<group>";
+		};
+		000000000000000000000013 /* Assets.xcassets */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		000000000000000000000015 /* Assets.xcassets in Resources */ = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000013 /* Assets.xcassets */;
+		};
+		000000000000000000000014 /* PrivacyInfo.xcprivacy */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xml";
+			path = "PrivacyInfo.xcprivacy";
+			sourceTree = "<group>";
+		};
+		000000000000000000000016 /* PrivacyInfo.xcprivacy in Resources */ = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000014 /* PrivacyInfo.xcprivacy */;
+		};
+		000000000000000000000010 /* GymCam.app */ = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "GymCam.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000011 /* GymCamTests.xctest */ = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "GymCamTests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000012 /* GymCamUITests.xctest */ = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "GymCamUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000001 /* GymCam */ = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 000000000000000000000017 /* GymCam configurations */;
+			buildPhases = (
+				000000000000000000000018 /* Sources GymCam */,
+				000000000000000000000019 /* Frameworks GymCam */,
+				00000000000000000000001A /* Resources GymCam */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (
+				000000000000000000000008 /* App */,
+				000000000000000000000009 /* Core */,
+				00000000000000000000000A /* Hardware */,
+				00000000000000000000000B /* UI */,
+			);
+			name = "GymCam";
+			packageProductDependencies = ();
+			productName = "GymCam";
+			productReference = 000000000000000000000010 /* GymCam.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000018 /* Sources GymCam */ = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000019 /* Frameworks GymCam */ = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001A /* Resources GymCam */ = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000015 /* Assets.xcassets in Resources */,
+				000000000000000000000016 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000002 /* GymCamTests */ = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 00000000000000000000001B /* GymCamTests configurations */;
+			buildPhases = (
+				00000000000000000000001C /* Sources GymCamTests */,
+				00000000000000000000001D /* Frameworks GymCamTests */,
+				00000000000000000000001E /* Resources GymCamTests */,
+			);
+			buildRules = ();
+			dependencies = (
+				00000000000000000000001F /* Application dependency GymCamTests */,
+			);
+			fileSystemSynchronizedGroups = (
+				00000000000000000000000C /* Tests */,
+			);
+			name = "GymCamTests";
+			packageProductDependencies = ();
+			productName = "GymCamTests";
+			productReference = 000000000000000000000011 /* GymCamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		00000000000000000000001C /* Sources GymCamTests */ = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001D /* Frameworks GymCamTests */ = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001E /* Resources GymCamTests */ = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001F /* Application dependency GymCamTests */ = {
+			isa = "PBXTargetDependency";
+			target = 000000000000000000000001 /* GymCam */;
+			targetProxy = 000000000000000000000020 /* Application proxy GymCamTests */;
+		};
+		000000000000000000000020 /* Application proxy GymCamTests */ = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 000000000000000000000004 /* Project */;
+			proxyType = 1;
+			remoteGlobalIDString = "000000000000000000000001";
+			remoteInfo = "GymCam";
+		};
+		000000000000000000000003 /* GymCamUITests */ = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 000000000000000000000021 /* GymCamUITests configurations */;
+			buildPhases = (
+				000000000000000000000022 /* Sources GymCamUITests */,
+				000000000000000000000023 /* Frameworks GymCamUITests */,
+				000000000000000000000024 /* Resources GymCamUITests */,
+			);
+			buildRules = ();
+			dependencies = (
+				000000000000000000000025 /* Application dependency GymCamUITests */,
+			);
+			fileSystemSynchronizedGroups = (
+				00000000000000000000000D /* UITests */,
+			);
+			name = "GymCamUITests";
+			packageProductDependencies = ();
+			productName = "GymCamUITests";
+			productReference = 000000000000000000000012 /* GymCamUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		000000000000000000000022 /* Sources GymCamUITests */ = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000023 /* Frameworks GymCamUITests */ = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000024 /* Resources GymCamUITests */ = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000025 /* Application dependency GymCamUITests */ = {
+			isa = "PBXTargetDependency";
+			target = 000000000000000000000001 /* GymCam */;
+			targetProxy = 000000000000000000000026 /* Application proxy GymCamUITests */;
+		};
+		000000000000000000000026 /* Application proxy GymCamUITests */ = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 000000000000000000000004 /* Project */;
+			proxyType = 1;
+			remoteGlobalIDString = "000000000000000000000001";
+			remoteInfo = "GymCam";
+		};
+		000000000000000000000005 /* Project configurations */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				000000000000000000000027 /* Project Debug */,
+				000000000000000000000028 /* Project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000027 /* Project Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				ONLY_ACTIVE_ARCH = "YES";
+				SDKROOT = "iphoneos";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = "Debug";
+		};
+		000000000000000000000028 /* Project Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = "NO";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				GCC_OPTIMIZATION_LEVEL = "s";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				ONLY_ACTIVE_ARCH = "NO";
+				SDKROOT = "iphoneos";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = "Release";
+		};
+		000000000000000000000017 /* GymCam configurations */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				000000000000000000000029 /* GymCam Debug */,
+				00000000000000000000002A /* GymCam Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000029 /* GymCam Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "de.gymcam.camera";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "Config/GymCam-Info.plist";
+			};
+			name = "Debug";
+		};
+		00000000000000000000002A /* GymCam Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "de.gymcam.camera";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "Config/GymCam-Info.plist";
+			};
+			name = "Release";
+		};
+		00000000000000000000001B /* GymCamTests configurations */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				00000000000000000000002B /* GymCamTests Debug */,
+				00000000000000000000002C /* GymCamTests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		00000000000000000000002B /* GymCamTests Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "de.gymcam.camera.tests";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = "YES";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GymCam.app/GymCam";
+			};
+			name = "Debug";
+		};
+		00000000000000000000002C /* GymCamTests Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "de.gymcam.camera.tests";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = "YES";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GymCam.app/GymCam";
+			};
+			name = "Release";
+		};
+		000000000000000000000021 /* GymCamUITests configurations */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				00000000000000000000002D /* GymCamUITests Debug */,
+				00000000000000000000002E /* GymCamUITests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		00000000000000000000002D /* GymCamUITests Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "de.gymcam.camera.uitests";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_TARGET_NAME = "GymCam";
+			};
+			name = "Debug";
+		};
+		00000000000000000000002E /* GymCamUITests Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "de.gymcam.camera.uitests";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				CODE_SIGN_STYLE = "Automatic";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_TARGET_NAME = "GymCam";
+			};
+			name = "Release";
+		};
+	};
+	rootObject = 000000000000000000000004 /* Project */;
+}

@@ -1,0 +1,46 @@
+name: GymCam für iPhone bauen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gymcam-ios-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event.repository.private == false
+    runs-on: macos-26
+    timeout-minutes: 45
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+    steps:
+      - name: Quellcode auschecken
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Projekt prüfen, Simulator testen und Geräte-IPA bauen
+        shell: bash
+        run: bash scripts/build-ios.sh
+
+      - name: IPA bereitstellen
+        uses: actions/upload-artifact@v7
+        with:
+          name: GymCam-iPhone
+          path: build/GymCam.ipa
+          retention-days: 3
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Protokolle und Testergebnis bereitstellen
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: GymCam-Protokolle
+          path: build/reports/
+          retention-days: 3
+          if-no-files-found: warn

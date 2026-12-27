@@ -1,0 +1,11 @@
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+__pycache__/
+Sicherung/
+*.ipa
+*.mobileprovision
+*.p12
+ENTWICKLUNGSAUFTRAG.md
