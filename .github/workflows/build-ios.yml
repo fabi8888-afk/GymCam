@@ -2,18 +2,26 @@ name: GymCam für iPhone bauen
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: Kostenloser macOS-Standardrunner
+        type: choice
+        default: Apple Silicon
+        options:
+          - Apple Silicon
+          - Intel
 
 permissions:
   contents: read
 
 concurrency:
-  group: gymcam-ios-${{ github.ref }}
+  group: gymcam-ios-${{ github.ref }}-${{ inputs.runner }}
   cancel-in-progress: false
 
 jobs:
   build:
     if: github.event.repository.private == false
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner == 'Intel' && 'macos-26-intel' || 'macos-26' }}
     timeout-minutes: 45
     env:
       DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
